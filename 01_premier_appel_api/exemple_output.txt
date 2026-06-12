@@ -1,0 +1,5 @@
+Réponse de Claude :
+
+Un agent IA est un petit robot intelligent à l'intérieur d'un ordinateur qui peut faire des tâches toutes seul sans qu'on lui dise exactement comment à chaque fois. Il peut lire ce qu'on lui demande, réfléchir à la meilleure façon de le faire, et ensuite agir pour nous aider. C'est comme un ami très utile qui peut chercher des informations, répondre à des questions ou ranger des choses à ta place, tout en apprenant de ce qu'il fait.
+
+Tokens utilisés : 52 en entrée, 131 en sortie.

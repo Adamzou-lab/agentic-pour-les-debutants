@@ -1,0 +1,20 @@
+Assistant personnel. Tape 'quitter' pour sortir.
+============================================================
+Toi : Combien font 1847 * 23 ?
+  [outil] calculer({'expression': '1847 * 23'})
+Assistant : 1847 * 23 = **42 481**.
+------------------------------------------------------------
+Toi : Note que je dois réviser le chapitre 4 demain.
+  [outil] sauvegarder_note({'contenu': 'Réviser le chapitre 4 demain'})
+Assistant : C'est noté ! N'oublie pas de réviser le chapitre 4 demain.
+------------------------------------------------------------
+Toi : Qu'est-ce qu'il y a dans mes notes ?
+  [outil] lire_notes({})
+Assistant : Tu as une seule note : "Réviser le chapitre 4 demain".
+------------------------------------------------------------
+Toi : Et multiplie le résultat du calcul de tout à l'heure par 2.
+  [outil] calculer({'expression': '42481 * 2'})
+Assistant : 42 481 * 2 = **84 962**.
+------------------------------------------------------------
+Toi : quitter
+À bientôt !

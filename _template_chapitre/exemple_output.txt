@@ -1,0 +1,2 @@
+(Colle ici le vrai output de ton terminal, obtenu en lançant : python exemple.py)
+(Pas une description, pas un résumé : le texte exact affiché par le script.)

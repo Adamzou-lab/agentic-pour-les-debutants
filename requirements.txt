@@ -1,0 +1,11 @@
+# Dépendances du repo. Installation : pip install -r requirements.txt
+
+# SDK officiel Anthropic (chapitres 01 à 04 et 06)
+anthropic>=0.109
+
+# Lecture du fichier .env qui contient la clé API
+python-dotenv>=1.0
+
+# Framework du chapitre 05 (version 0.3, compatible Python 3.9+)
+langchain>=0.3,<0.4
+langchain-anthropic>=0.3,<0.4

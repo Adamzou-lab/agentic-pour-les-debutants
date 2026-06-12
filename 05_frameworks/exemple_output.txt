@@ -1,0 +1,26 @@
+
+Question : Quel temps fait-il à Toulouse ?
+
+
+> Entering new AgentExecutor chain...
+
+Invoking: `get_meteo` with `{'ville': 'Toulouse'}`
+responded: [{'id': 'toolu_01QywCksfbJ7umUo73nBo4i8', 'caller': {'type': 'direct'}, 'input': {}, 'name': 'get_meteo', 'type': 'tool_use', 'index': 0, 'partial_json': '{"ville": "Toulouse"}'}]
+
+21 degrés, grand soleil[{'text': "À Toulouse, il fait actuellement **21 degrés avec un grand soleil** ☀️. C'est un très beau temps !", 'type': 'text', 'index': 0}]
+
+> Finished chain.
+Réponse finale : À Toulouse, il fait actuellement **21 degrés avec un grand soleil** ☀️. C'est un très beau temps !
+
+Question : Combien font 847 * 392 ?
+
+
+> Entering new AgentExecutor chain...
+
+Invoking: `calculer` with `{'expression': '847 * 392'}`
+responded: [{'id': 'toolu_01N3HuiSHGL4SH8H27Zotiox', 'caller': {'type': 'direct'}, 'input': {}, 'name': 'calculer', 'type': 'tool_use', 'index': 0, 'partial_json': '{"expression": "847 * 392"}'}]
+
+332024[{'text': '847 × 392 = **332 024**', 'type': 'text', 'index': 0}]
+
+> Finished chain.
+Réponse finale : 847 × 392 = **332 024**

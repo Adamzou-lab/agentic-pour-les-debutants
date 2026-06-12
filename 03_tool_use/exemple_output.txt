@@ -1,0 +1,10 @@
+Question : Quel temps fait-il à Toulouse ?
+  -> L'agent demande l'outil get_meteo avec les paramètres {'ville': 'Toulouse'}
+  <- Résultat : 21 degrés, grand soleil
+Réponse finale : À Toulouse, il fait actuellement **21 degrés avec grand soleil**. C'est une belle journée ensoleillée ! ☀️
+------------------------------------------------------------
+Question : Combien font 847 * 392 ?
+  -> L'agent demande l'outil calculer avec les paramètres {'expression': '847 * 392'}
+  <- Résultat : 332024
+Réponse finale : 847 * 392 = **332 024**
+------------------------------------------------------------

@@ -1,0 +1,16 @@
+Question : Pourquoi le ciel est-il bleu mais le coucher de soleil orange ?
+
+RAISONNEMENT :
+1. La question porte sur deux phénomènes optiques différents : la couleur du ciel de jour et celle du coucher de soleil.
+2. Je dois expliquer la diffusion de la lumière dans l'atmosphère (cas général et spécifique).
+3. Éléments fiables : la diffusion de Rayleigh, la longueur d'onde de la lumière, l'épaisseur de l'atmosphère traversée.
+4. Je suis sûr de ces mécanismes : ils sont établis en physique optique.
+5. Je vais structurer : cause commune (atmosphère) + deux cas distincts (ciel vs coucher).
+
+RÉPONSE :
+
+La couleur du ciel et du coucher de soleil dépend de la **diffusion de Rayleigh** : les molécules d'air dévient la lumière du soleil. La lumière **bleue** a une courte longueur d'onde, elle se diffuse davantage, ce qui teinte le ciel en bleu pendant la journée.
+
+Au coucher, la lumière parcourt une **plus grande épaisseur d'atmosphère** (trajet oblique). Les longueurs d'onde courtes (bleue, verte) sont presque entièrement diffusées et disparaissent. Seules les longueurs d'onde longues (orange, rouge) atteignent nos yeux, d'où la couleur chaude.
+
+C'est le même phénomène, mais avec deux géométries différentes.

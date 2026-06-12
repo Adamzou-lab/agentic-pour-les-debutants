@@ -1,0 +1,16 @@
+# La clé API ne doit JAMAIS être versionnée
+.env
+
+# Fichiers compilés Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+.venv/
+venv/
+
+# Fichiers générés par les exemples
+06_projet_final/mes_notes.txt
+
+# Fichiers système macOS
+.DS_Store
